@@ -136,3 +136,12 @@ demo for sensitive recordings or recordings that exceed the cloud resources.
 The experiment uses Cassia Valentini-Botinhao’s noisy speech database via
 JacobLinCool’s 16 kHz VoiceBank–DEMAND mirror. The original dataset lists a
 CC BY 4.0 license. [University of Edinburgh DataShare](https://doi.org/10.7488/ds/2117).
+
+## Tests
+
+The tests run on CPU and need no data or checkpoints:
+
+```powershell
+& $projectPython -m pip install pytest
+& $projectPython -m pytest -q
+```
